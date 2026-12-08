@@ -13,7 +13,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.svg">
-    <img src="docs/assets/hero-light.svg" alt="An agent calls the gateway. The gateway, the one solid block, runs the governance check and calls this mock server. The mock, drawn with a dashed outline, exposes get_account_balance, wire_transfer and reverse_transaction." width="880">
+    <img src="docs/assets/hero-light.svg" alt="Three shapes in a row, joined by pairs of thin arrows for calls and replies. A thin outlined square is the agent. A pale filled square is the gateway, where the governance check runs. A larger dashed outline is this mock server, holding the tool names get_account_balance, wire_transfer and reverse_transaction." width="880">
   </picture>
 </p>
 
