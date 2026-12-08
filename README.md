@@ -13,7 +13,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.svg">
-    <img src="docs/assets/hero-light.svg" alt="Three shapes in a row, joined by pairs of thin arrows for calls and replies. A thin outlined square is the agent. A pale filled square is the gateway, where the governance check runs. A larger dashed outline is this mock server, holding the tool names get_account_balance, wire_transfer and reverse_transaction." width="880">
+    <img src="docs/assets/hero-light.svg" alt="An agent, a gateway that runs the governance check, and a dashed box for this mock treasury, joined by thin arrows. The calls going right are solid ink and lead to wire_transfer, the one tool in the box drawn in full ink with a chevron pointing out. get_account_balance sits above it in grey, and reverse_transaction below it with a chevron pointing back." width="880">
   </picture>
 </p>
 
